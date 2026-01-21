@@ -1,0 +1,8 @@
+
+{
+  "name": "Nexus POS Pro",
+  "description": "Sistema de Automação Comercial Premium com Supabase e Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
